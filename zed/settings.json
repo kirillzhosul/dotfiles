@@ -1,0 +1,317 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "language_models": {
+    "ollama": {
+      "api_url": "http://192.168.0.101:11434",
+    },
+  },
+
+  "ensure_final_newline_on_save": false,
+  "remove_trailing_whitespace_on_save": false,
+  "show_edit_predictions": false,
+  "edit_predictions": {
+    "ollama": {
+      "api_url": "http://192.168.0.101:11434",
+      "model": "qwen2.5-coder:3b",
+    },
+    "provider": "ollama",
+  },
+
+  "lsp": {
+    "gofra": {
+      "binary": {
+        "path": "/Users/kirillzhosul/Library/Caches/pypoetry/virtualenvs/gofra-VZ1b3Tl0-py3.12/bin/python",
+        "arguments": ["-m", "gofra", "lsp"],
+      },
+    },
+
+    "vtsls": {
+      "settings": {
+        "typescript": {
+          "updateImportsOnFileMove": {
+            "enabled": "always",
+          },
+        },
+        "javascript": {
+          "updateImportsOnFileMove": {
+            "enabled": "always",
+          },
+        },
+      },
+      "enable_lsp_tasks": true,
+    },
+  },
+
+  "auto_signature_help": true,
+  "close_on_file_delete": true,
+  "cli_default_open_behavior": "new_window",
+  "colorize_brackets": true,
+  "tasks": {
+    "enabled": false,
+  },
+  "lsp_document_colors": "inlay",
+  "code_lens": "on",
+  "inlay_hints": {
+    "show_parameter_hints": false,
+    "show_background": true,
+    "show_type_hints": false,
+    "show_value_hints": true,
+    "enabled": true,
+  },
+  "completion_menu_item_kind": "symbol",
+  "always_treat_brackets_as_autoclosed": true,
+  "format_on_save": "on",
+  "indent_guides": {
+    "background_coloring": "disabled",
+    "coloring": "fixed",
+    "line_width": 1,
+    "enabled": true,
+  },
+  "hard_tabs": false,
+  "toolbar": {
+    "code_actions": false,
+    "agent_review": true,
+    "selections_menu": true,
+    "quick_actions": true,
+    "breadcrumbs": true,
+  },
+  "scrollbar": {
+    "axes": {
+      "vertical": true,
+      "horizontal": true,
+    },
+    "git_diff": true,
+    "cursors": true,
+  },
+  "inline_code_actions": true,
+  "show_signature_help_after_edits": true,
+  "autoscroll_on_clicks": true,
+  "scroll_beyond_last_line": "one_page",
+  "agent_buffer_font_size": 19.0,
+  "mouse_wheel_zoom": true,
+  "gutter": {
+    "folds": true,
+    "bookmarks": false,
+    "runnables": true,
+    "line_numbers": true,
+    "breakpoints": false,
+  },
+  "on_last_window_closed": "quit_app",
+  "redact_private_values": false,
+  "default_open_behavior": "existing_window",
+  "session": {
+    "trust_all_worktrees": true,
+  },
+  "show_wrap_guides": true,
+  "current_line_highlight": "all",
+  "unnecessary_code_fade": 0.3,
+  "cursor_shape": "bar",
+  "text_rendering_mode": "platform_default",
+  "agent_ui_font_size": 16.0,
+  "ui_font_weight": 350.0,
+  "ui_font_family": "Cascadia Code",
+  "buffer_line_height": "standard",
+  "buffer_font_weight": 350.0,
+  "which_key": {
+    "enabled": false,
+  },
+  "autosave": {
+    "after_delay": {
+      "milliseconds": 1000,
+    },
+  },
+  "use_smartcase_search": true,
+  "search": {
+    "center_on_match": true,
+    "include_ignored": false,
+    "case_sensitive": false,
+    "whole_word": false,
+  },
+  "use_system_window_tabs": false,
+  "focus_follows_mouse": {
+    "enabled": false,
+  },
+  "bottom_dock_layout": "contained",
+  "tab_bar": {
+    "show_pinned_tabs_in_separate_row": false,
+    "show_tab_bar_buttons": false,
+    "show_nav_history_buttons": false,
+    "show": true,
+  },
+  "title_bar": {
+    "button_layout": "platform_default",
+    "show_menus": true,
+    "show_user_picture": true,
+    "show_user_menu": true,
+    "show_sign_in": false,
+    "show_onboarding_banner": true,
+    "show_project_items": true,
+    "show_branch_name": true,
+    "show_branch_status_icon": true,
+  },
+  "debugger": {
+    "button": false,
+  },
+  "diagnostics": {
+    "button": true,
+    "inline": {
+      "enabled": true,
+      "max_severity": null,
+    },
+  },
+  "collaboration_panel": {
+    "dock": "left",
+    "button": false,
+  },
+  "git_panel": {
+    "group_by": "staging",
+    "entry_primary_click_action": "file_diff",
+    "diff_stats": true,
+    "file_icons": false,
+    "tree_view": true,
+    "collapse_untracked_diff": false,
+    "status_style": "icon",
+    "dock": "left",
+    "button": true,
+  },
+  "git": {
+    "branch_picker": {
+      "show_author_name": true,
+    },
+    "blame": {
+      "show_avatar": true,
+    },
+    "inline_blame": {
+      "show_commit_summary": false,
+      "min_column": 0,
+      "padding": 7,
+      "delay_ms": 0,
+      "location": "inline",
+      "enabled": true,
+    },
+    "git_gutter": "tracked_files",
+    "enable_diff": true,
+    "enable_status": true,
+  },
+  "calls": {
+    "mute_on_join": true,
+  },
+  "disable_ai": true,
+  "proxy": "",
+  "when_closing_with_no_tabs": "close_window",
+  "terminal": {
+    "font_size": 17.0,
+    "button": true,
+    "flexible": true,
+    "show_count_badge": false,
+    "dock": "bottom",
+    "shell": "system",
+    "font_family": "Cascadia Code",
+    "blinking": "on",
+    "detect_venv": "off",
+  },
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+  },
+  "project_panel": {
+    "folder_indicator": "icon",
+    "button": true,
+    "hide_hidden": false,
+    "hide_root": true,
+    "indent_guides": {
+      "show": "always",
+    },
+    "git_status_indicator": false,
+    "diagnostic_badges": true,
+    "show_diagnostics": "all",
+    "bold_folder_labels": true,
+    "scrollbar": {
+      "show": "auto",
+    },
+    "auto_reveal_entries": true,
+    "indent_size": 20.0,
+    "file_icons": true,
+    "entry_spacing": "standard",
+    "default_width": 240.0,
+    "hide_gitignore": false,
+    "dock": "left",
+    "git_status": true,
+  },
+  "outline_panel": {
+    "file_icons": true,
+    "dock": "left",
+    "button": true,
+    "git_status": true,
+  },
+  "base_keymap": "VSCode",
+  "agent": {
+    "threads_sidebar": {
+      "position": "right",
+    },
+    "dock": "right",
+    "enable_feedback": false,
+    "enabled": false,
+    "button": false,
+    "favorite_models": [],
+    "model_parameters": [],
+  },
+  "preview_tabs": {
+    "enable_preview_from_project_panel": true,
+    "enabled": true,
+  },
+  "status_bar": {
+    "show_active_file": false,
+    "line_endings_button": false,
+    "cursor_position_button": false,
+    "active_encoding_button": "non_utf8",
+    "active_language_button": false,
+    "experimental.show": true,
+  },
+  "tabs": {
+    "show_close_button": "hover",
+    "show_diagnostics": "off",
+    "activate_on_close": "left_neighbour",
+    "file_icons": false,
+    "git_status": true,
+    "close_position": "right",
+  },
+  "minimap": {
+    "thumb": "hover",
+    "show": "always",
+  },
+  "cursor_blink": true,
+  "buffer_font_family": "Cascadia Code",
+
+  "file_types": {
+    "gofra": ["*.gof"],
+    "properties": [".env", "*.env", "consumer"],
+  },
+  "tab_size": 2,
+  "auto_indent_on_paste": true,
+  "linked_edits": true,
+  "use_on_type_format": true,
+  "use_auto_surround": true,
+  "show_whitespaces": "trailing",
+  "soft_wrap": "editor_width",
+  "icon_theme": {
+    "mode": "light",
+    "light": "Zed (Default)",
+    "dark": "Zed (Default)",
+  },
+  "ui_font_size": 20.0,
+  "buffer_font_size": 19.0,
+  "theme": {
+    "mode": "system",
+    "light": "One Light",
+    "dark": "Gruvbox Dark Hard",
+  },
+}
+
